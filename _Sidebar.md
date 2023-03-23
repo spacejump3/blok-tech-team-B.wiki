@@ -10,7 +10,6 @@
 * [Version Control](https://github.com/spacejump3/blok-tech-team-B/wiki/git)
 * [Local Dev Environment](https://github.com/spacejump3/blok-tech-team-B/wiki/local)
 * [Linters and Standards](https://github.com/spacejump3/blok-tech-team-B/wiki/linters)
-* [Deployment](https://github.com/spacejump3/blok-tech-team-B/wiki/deployment)
 
 ## Server-side
 * [Templating engine](https://github.com/spacejump3/blok-tech-team-B/wiki/templating)
