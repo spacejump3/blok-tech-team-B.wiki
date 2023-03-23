@@ -1,7 +1,5 @@
 # Design
 
-Think about the look and feel of your application. Create a moodboard, a brand tile, pick colors, pick typography etc. Look for inspiration online on pinterest or design websites.
+Voor het verkrijgen van een samenhangende websites zijn we begonnen met het maken van een kleine huisstijl, waar iedere teamlid zich aan kan houden. Binnen zijn/haar eigen feature is het teamlid vrij om zelf de look en feel te kiezen, maar is wel afhankelijk van de huisstijl. 
 
-Methods that can be used for research:
-* https://cmdmethods.nl/cards/stepping-stones/mood-board
-* http://styletil.es
+![huisstijl](https://user-images.githubusercontent.com/112825800/227216112-82706433-957c-4583-bc93-ce67b36186d1.png)
