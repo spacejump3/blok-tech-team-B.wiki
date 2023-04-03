@@ -1,6 +1,5 @@
 ## Concept
 * [Concept](https://github.com/spacejump3/blok-tech-team-B/wiki/concept)
-* [Requirements](https://github.com/spacejump3/blok-tech-team-B/wiki/requirements)
 * [Design & Styling](https://github.com/spacejump3/blok-tech-team-B/wiki/design)
 * [Interface](https://github.com/spacejump3/blok-tech-team-B/wiki/interface)
 
