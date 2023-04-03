@@ -1,9 +1,7 @@
-# Interface
+# Wireframes 📝
+Voor onze webapplicatie hebben we wireframes geschetst om een beter beeld van het wenselijke resultaat te krijgen.
+Het is een ruwe schets met kort de features per pagina. Uiteindelijk zijn we deels van deze wireframes afgeweken.
+![wireframes](https://user-images.githubusercontent.com/96444157/229495280-0d0f50e7-05c4-4aba-acfb-8a3d94922eb5.jpeg)
+:--:
+_Lofi wireframes_
 
-Create a wireframe (lo-fi/high-fi) to sketch out how your interface should look. If you want you can also apply design and styling and create a full blown visual interface but you don't want to spend too much time creating visual designs.
-
-You'll probably want to turn your screens into a wireflow to get a feel for the flow of the application and how a user navigates your features and parts of your application.
-
-Methods that can be used for research:
-* https://cmdmethods.nl/cards/workshop/sketching
-* https://cmdmethods.nl/cards/stepping-stones/design-specification
