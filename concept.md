@@ -10,7 +10,7 @@ Als brainstorm methode hebben wij verschillende features bedacht die wij kunnen 
 _Woordweb features_
 
 ## Features 🔮
-Uiteindelijk hebben wij de een feature gekoppeld aan een teamgenoot:
+Uiteindelijk hebben wij één feature gekoppeld aan elke teamgenoot:
 * **Inloggen** voor Lisa
 * **Registreren** voor Luca
 * **Commenten** voor Stephan
