@@ -1,1 +1,1 @@
-Wiki for Blok Tech | TEAM B | TEC 2 |
+Wiki for Blok Tech | TEAM B | TEC 2 | 
