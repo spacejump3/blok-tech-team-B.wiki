@@ -8,7 +8,6 @@
 * [Linters and Standards](https://github.com/spacejump3/blok-tech-team-B/wiki/linters)
 
 ## Server-side
-* [Application structure](https://github.com/spacejump3/blok-tech-team-B/wiki/structure)
 * [Database structure](https://github.com/spacejump3/blok-tech-team-B/wiki/database)
 
 ## Features
