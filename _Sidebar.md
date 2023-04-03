@@ -13,7 +13,7 @@
 
 ## Features
 * [Feature Joppe]()
-* [Feature Luca]()
+* [Feature Luca](https://github.com/spacejump3/blok-tech-team-B/wiki/Feature-Luca)
 * [Feature Thimo]()
 * [Feature Stephan]()
 * [Feature Lisa]()
