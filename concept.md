@@ -1,13 +1,20 @@
-# PawfectMatch 🐾
+# Ideas & concept 🧚🏼
+`PawfectMatch` is begonnen als een webapplicatie dat mensen matcht met een dier dat geadopteerd kan worden.
+Met behulp van een team van vijf mensen is deze minimale feature uitgewerkt tot een werkende webapplicatie. We hebben gebrainstormd en bedacht welke features nodig zijn om een toffe webapplicatie te maken
 
-Write about your ideas and concepts you have come up with for the matching application.
+## Brainstormen 🧠
+Als brainstorm methode hebben wij verschillende features bedacht die wij kunnen implementeren in onze webapplicatie. We hebben de verschillende features in een woordweb geplaatst waardoor het overzichtelijk blijft. Per persoon hebben we bekeken welke feature het beste bij wie past. Uiteindelijk hebben wij vijf features uit dit woordweb gehaald om uit te werken in onze webapplicatie. 
 
-- Did you look at other matching applications for ideas?
-- What features do other matching applications have?
+![Brainstormen](https://user-images.githubusercontent.com/96444157/229492614-ee8f7d1b-6d3c-4fd9-b443-633e54dc6c32.jpeg)
+:--:
+_Woordweb features_
 
-Methods that can be used for research:
-* https://cmdmethods.nl/cards/library/benchmark-creation
-* https://cmdmethods.nl/cards/library/best-good-and-bad-practices
-* https://cmdmethods.nl/cards/library/competitive-analysis
-* https://cmdmethods.nl/cards/stepping-stones/concept
-* https://cmdmethods.nl/cards/workshop/ideation
+## Features 🔮
+Uiteindelijk hebben wij de een feature gekoppeld aan een teamgenoot:
+* **Inloggen** voor Lisa
+* **Registreren** voor Luca
+* **Commenten** voor Stephan
+* **Uploaden** voor Joppe
+* **Liken** voor Thimo
+
+
