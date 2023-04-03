@@ -1,19 +1,16 @@
-# Linters
+# Linters regels 👩🏼‍⚖️
+Voor dit onderdeel is het ook belangrijk dat iedereen op één lijn werkt. Dit zorgt voor minder werk op het eind.
 
-Write about how you implemented linters and how you researched them.
-
-## Regeltjes
-
-## ALGEMEEN
-- Comments in het Nederlands.
+## Algemeen 🔍
+- Comments in het Nederlands
 - Classes, variables in het Engels
 - We gebruiken prettier als formatter/linter
 
-### HTML
+### HTML 👨🏽‍💻
 - We gebruiken EJS als templating engine
 - We gebruiken double qoutes
 
-### JavaScript
+### JavaScript ⚙️
 - We gebruiken single quotes
 - We sluiten niet af met ';' 
 - We gebruiken ES6 functies
@@ -28,7 +25,7 @@ if (true) {
 ```
 - Daarnaast zetten we de 'else' naast de curly brackets
 
-### CSS
+### CSS 🎨
 - properties proberen we zoveel mogelijk te groeperen. We gebruiken deze website als voorbeeld https://9elements.com/css-rule-order/
 - We gebruiken altijd hex codes voor kleuren
 - We laten één regel ruimte tussen de property groepen. Voorbeeld:
@@ -66,9 +63,3 @@ li {
 	background-color: #0003;
 }
 ```
-
-
-* What linters did you research and why did you chose a specific linter to install into your project?
-* What formatters did you research and why did you chose a specific linter to install into your project?
-* How are your linters and formatters being used? Through NPM run script? With an extension in your code editor?
-* How did you configure the linters and what rules are you using?
