@@ -2,14 +2,18 @@
 Ons proces is voor elk teamlid anders verlopen. We zullen per persoon stilstaan hoe wij onze tijd als team hebben ervaren. Alles is hieronder beschreven.
 
 ## Proces Luca 🍋
-Ik vond het erg wennen om in een team te werken in plaats van individueel. Het had vele voordelen maar ook een aantal nadelen. Ook ben ik er nu echt achter gekomen hoe github werkt, het werd voor mij vooral helder toen we eenmaal in een team begonnen te werken.
+Ik vond het erg wennen om in een team te werken in plaats van individueel. Het had vele voordelen maar ook een aantal nadelen. Ook ben ik er nu echt achter gekomen hoe github werkt, het werd voor mij vooral helder toen we eenmaal in een team begonnen te werken. Qua code samen voegen ging alles goed. Het was wel even wennen om een eigen branche te hebben en wat je waar naartoe pusht of wat je pullt. Gelukkig wende dit snel en verliep dat daarom ook prima.
 Per week zal ik beschrijven hoe voor mij de week is verlopen en wat goed en minder goed is gegaan.
 
 ### Week 1 🐢
+In de eerste week zijn we begonnen met kiezen over op welke feature we gaan voortborduren. Na een overleg hebben we als groep besloten om met mijn feature verder te gaan. Nadat dat vastgesteld was hebben we bedacht wie welke feature gaat maken. Ik koos ervoor om mijn al bestaande feature uit te breiden. De eerste week was nog even wennen aangezien we ineens in een groep samen moesten werken. De communicatie verliep goed  en we hadden gelijk plannen gemaakt om af te spreken om zo verder aan onze website te werken.
 
 ### Week 2 👩🏼‍💻
+In de tweede week kwam ik erachter dat het best lastig was om interessante nieuwe code bij mijn filter feature toe te voegen. Ik heb toen, in overleg met mijn team, besloten om een nieuwe feature te maken en te leren. Namelijk, registreren. Lisa was al bezig met inloggen dus ik stond er gelukkig niet helemaal alleen voor. Uiteindelijk heb ik vrij snel registreren kunnen coderen. In de tweede week is het daarom gelukt om mijn feature af te maken.
 
 ### Week 3 🥇
+De derde week was erg spannend als team. Deze week hebben we een aantal dagen afgesproken om onze features aan elkaar te koppelen en de puntjes op de i te zetten. Ik vond het erg leuk om de site een geheel te zien worden. Ik heb erg veel geleerd van mijn eigen werk maar ook van  de andere hun werk. Het koppelen aan elkaar ging best soepel, we hadden eerder wat error meldingen vanuit github dan dat het bij ons niet merkte. Gelukkig waren dat vooral merge conflicts, wat niet een al te groot drama was. 
+Ik heb me deze week vooral bezig gehouden met de styling en nog kleine dingetjes toe te voegen, zoals een error melding wat wordt weergegeven wanneer de gebruiker al bestaat.
 
 ## Proces Joppe 🦜
 Ik vind dat het samen werken aan één applicatie vrij goed verliep. Er waren af en toe wat problemen met stukken code die niet goed samen gingen, maar over het algemeen sloten de features die iedereen bouwde goed op elkaar aan. Hoewel de code zelf niet veel problemen gaf, hadden we die bij GitHub wel. Meestal waren merge conflicts niet moeilijk op te lossen, maar achteraf bleek er dan code van iemand verdwenen te zijn. Het was dan veel zoekwerk om die code weer terug te krijgen. Ik begrijp niet waarom dit zo vaak gebeurde. Misschien dat ik het concept van pull request en mergen nog niet helemaal begrijp.
