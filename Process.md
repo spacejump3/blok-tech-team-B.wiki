@@ -1,4 +1,4 @@
-# Process 📈
+# Proces 📈
 Ons proces is voor elk teamlid anders verlopen. We zullen per persoon stilstaan hoe wij onze tijd als team hebben ervaren. Alles is hieronder beschreven.
 
 ## Proces Luca 🍋
