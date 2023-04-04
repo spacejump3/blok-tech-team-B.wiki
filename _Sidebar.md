@@ -15,7 +15,7 @@
 * [Feature Luca](https://github.com/spacejump3/blok-tech-team-B/wiki/Feature-Luca)
 * [Feature Thimo]()
 * [Feature Stephan]()
-* [Feature Lisa]()
+* [Feature Lisa](https://github.com/spacejump3/blok-tech-team-B/wiki/Feature-Lisa)
 
 ## Client-side
 * [Client-side Component](https://github.com/spacejump3/blok-tech-team-B/wiki/component)
