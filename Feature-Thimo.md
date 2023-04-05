@@ -68,7 +68,7 @@ De gebruiker krijgt bij het verwijderen het volgende te zien:
 ![Schermafbeelding 2023-04-05 215746](https://user-images.githubusercontent.com/94388546/230194155-c5897cd7-3e86-4787-b4b5-d10bc055c1c6.jpg)
 <br></br>
 
-Om de dieren weer te geven die zijn toegevoegd aan favorieten wordt bij het bezoeken van de `saved pets` pagina de volgende functie gebruikt waarbij er wordt gekeken of de `liked` van het dier naar `true` is veranderd. Vervolgens worden deze dieren meegestuurd als data bij het renderen van de 'saved pets` pagina.
+Om de dieren weer te geven die zijn toegevoegd aan favorieten wordt bij het bezoeken van de `saved pets` pagina de volgende functie gebruikt waarbij er wordt gekeken of de `liked` van het dier naar `true` is veranderd. Vervolgens worden deze dieren meegestuurd als data bij het renderen van de `saved pets` pagina.
 ```javascript
 exports.favorites = async (req, res) => {
    const query = { liked: true }
