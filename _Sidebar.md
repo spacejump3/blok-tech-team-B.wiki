@@ -13,8 +13,8 @@
 ## Features
 * [Feature Joppe](https://github.com/spacejump3/blok-tech-team-B/wiki/Feature-Joppe)
 * [Feature Luca](https://github.com/spacejump3/blok-tech-team-B/wiki/Feature-Luca)
-* [Feature Thimo]()
-* [Feature Stephan]()
+* [Feature Thimo](https://github.com/spacejump3/blok-tech-team-B/wiki/Feature-Thimo)
+* [Feature Stephan](https://github.com/spacejump3/blok-tech-team-B/wiki/Feature-Stephan)
 * [Feature Lisa](https://github.com/spacejump3/blok-tech-team-B/wiki/Feature-Lisa)
 
 ## Topics
