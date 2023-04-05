@@ -38,4 +38,56 @@ Bij de techniek salting wordt er een extra, willekeurige reeks tekens toegevoegd
 
 Het zout wordt dan samen met het gehashte wachtwoord opgeslagen in de database. Als een aanvaller toegang krijgt tot de database, kan hij het gehashte wachtwoord niet direct raden, omdat het zout het wachtwoord onherkenbaar maakt. De aanvaller moet het wachtwoord raden samen met het zout, en dit maakt het raden van het wachtwoord veel moeilijker en neemt veel meer tijd in.
 
+### Hoe werkt dit?
+Het begint bij het registreren, als de gebruiker nog niet in de database staat, word als 
+``` javascript
 
+const username_filled = req.body.username.toLowerCase()
+const email_filled = req.body.email.toLowerCase()
+const password_filled = req.body.wachtwoord
+
+// als de gebruiker niet bestaat, voeg dan de nieuwe gebruiker toe aan de database
+else {
+  const hashedPassword = await bcrypt.hash(password_filled, 5)
+  const newUser = {
+	username: username_filled,
+	email: email_filled,
+	password: hashedPassword
+}
+```
+Uit de req.body komen alle formulier antwoorden, hierbij ook een wachtwoord wat de gebruikers in hebben gevoerd (password_filled). Als de gebruiker nog niet gevonden is word vervolgens een gehashte wachtwoord gemaakt van de password_filled, met een salt van 5. De waarde "5" die wordt weergeven is het aantal keer dat het wachtwoord wordt gehasht. Hoe hoger dit getal, hoe langer het duurt om het wachtwoord te hashen, wat het voor aanvallers moeilijker maakt om het oorspronkelijke wachtwoord te raden.
+Als laatst wordt er een nieuwe user aangemaakt en word deze met de nieuwe hashedPassword naar de database gestuurd.
+
+Vervolgens word hij doorgestuurd naar de inlogpagina waarbij het volgende gebeurt, het opgegeven wachtwoord via de req.body.wachtwoord, weer het ingevulde wachtwoord, word doorgestuurd en gecontroleerd of dit het juiste wachtwoord is om zo in te loggen. Als eerst zoeken we met het mail adress naar de gezochte gebruiker, als dit klopt gaat nu bycript.compare aan de gang. Hij kijkt of het ingevulde wachtwoord overeenkomt met het gehashte wachtwoord in de database en kijkt of dit een match is. Zodra dit klopt word er nu een sessie gestart, en anders word hij weer terug gestuurd met een foutmelding
+
+```
+exports.inloggen = async (req, res) => {
+	try {
+		const email_filled = req.body.email.toLowerCase()
+		const password_filled = req.body.wachtwoord
+
+		// ingevulde wachtwoord moet overeenkomen met de hash
+		// Controleert of beide voorwaardes voldoen om verder in te loggen
+		const userValidation = await req.app.get('database').collection('users').findOne({
+			email: email_filled
+		})
+
+		if(userValidation) {
+			// Vergelijk het ingevoerde wachtwoord met het gehashte wachtwoord uit de database
+			const isMatch = await bcrypt.compare(password_filled, userValidation.password)
+
+			if(isMatch) {
+				req.session.userid = userValidation._id
+				req.session.save()
+				res.redirect('/profile')
+			} else {
+				res.redirect('/login/failed')
+			}
+		} else {
+			res.redirect('/login/failed')
+		}
+	} catch (err) {
+		console.log(err)
+	}
+}
+```
