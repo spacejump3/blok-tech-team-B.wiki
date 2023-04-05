@@ -13,7 +13,6 @@ Knop in `result.ejs` voor toevoegen aan favorieten:
 <form class="favoriteForm" method="post" action="/liked">
     <input type="hidden" name="petname" value="<%= pet.name %>">
     <button class="likeBtn" name="favorite" type="submit" value="<%= pet._id %>">Favorite</button>
-    <a class="anchor-button" href="/result/<%= pet._id %>">More info</a>
 </form>
 ```
 
@@ -22,7 +21,6 @@ Knop in `favorites.ejs` voor verwijderen uit favorieten:
 <form class="favoriteForm" method="post" action="/removelike">
     <input type="hidden" name="favoritename" value="<%= favorite.name %>">
     <button class="unlikeBtn" name="favorite" type="submit" value="<%= favorite._id %>">Remove</button>
-    <a href="/result/<%= favorite._id %>">More info</a>
 </form>
 ```
 
