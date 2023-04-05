@@ -32,10 +32,13 @@ In de laatste week heb ik veel geholpen met het afmaken en samenvoegen van de ve
 ## Proces Stephan 
 
 ### Week 1 
+In de eerste week heb ik samen met Joppe de GitHub repo opgezet en een begin gemaakt aan de MVC controllers. We hebben ook besloten welke site we als basis zouden gebruiken. Toen we dat hadden besloten, realiseerde ik dat mijn feature er niet echt lekker in paste. Eigenlijk zat mijn feature er al een beetje in namelijk. Ik heb dus besloten om een 'reageren' feature te maken. Wel even spannend, want dat betekende dat ik eigenlijk from scratch een nieuwe feature moest gaan maken.
 
 ### Week 2 
+In week twee heb ik een poging gedaan om te beginnen aan mijn feature. Ik merkte al snel dat het best lastig was om een comment section te programmeren waardoor ik niet veel progressie kon maken. Uiteindelijk was het me wel gelukt om een focus pagina te maken voor individuele dieren. Ik kon alle eigenschappen van een specifiek dier dus tonen op die pagina. De comment feature zelf was nog niet gelukt...
 
 ### Week 3 
+In de laatste week kon Joppe mij op weg helpen met de comment feature. Uiteindelijk is het helemaal gelukt. Daarna ben ik verder gegaan met de styling van mijn pagina en kon ik ook op basis van Joppe's feature meerdere afbeeldingen van één dier tonen op de focus pagina. Al in al ben ik erg tevreden met resultaat, maar het is zeker waard om dit soort projecten nog zelf te doen om verder te oefenen. Sommige dingen qua backend en JavaScript zijn namelijk nog steeds heel verwarrend voor mij.
 
 ## Proces Lisa 
 
