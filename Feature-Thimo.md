@@ -42,6 +42,9 @@ exports.like = async (req, res) => {
     res.render('liked', { favoritePetLiked: `Succesfully added ${favoritePetName} to favorites!` })
 };
 ```
+<br></br>
+![Schermafbeelding 2023-04-05 215726](https://user-images.githubusercontent.com/94388546/230193990-efb449b9-5d97-452f-b8d1-c2845053f5f7.jpg)
+<br></br>
 
 De functie voor het verwijderen van een dier uit favorieten werkt precies hetzelfde alleen wordt hier de `liked` weer veranderd naar `false`
 ```javascript
@@ -59,6 +62,9 @@ exports.removeLike = async (req, res) => {
    res.render('liked', { favoritePetLiked: `Succesfully removed ${favoritePetName} from favorites!` })
 }
 ```
+<br></br>
+![Schermafbeelding 2023-04-05 215746](https://user-images.githubusercontent.com/94388546/230194155-c5897cd7-3e86-4787-b4b5-d10bc055c1c6.jpg)
+<br></br>
 
 Om de dieren weer te geven die zijn toegevoegd aan favorieten wordt bij het bezoeken van de 'saved pets` de volgende functie gebruikt waarbij er wordt gekeken of de `liked` van het dier naar `true` is veranderd. Vervolgens worden deze dieren meegestuurd als data bij het renderen van de 'saved pets` pagina.
 ```javascript
