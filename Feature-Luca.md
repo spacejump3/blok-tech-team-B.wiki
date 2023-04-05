@@ -20,3 +20,6 @@ Omdat de user wordt afgekapt, wordt er niet dubbele data opgeslagen in de user c
 ![Error pagina](https://user-images.githubusercontent.com/96444157/229505250-907e879f-ddf8-4fd0-947a-956ee73ea5ee.png)
 :--:
 _Error pagina_
+
+## Hoe werkt het? 📝
+
