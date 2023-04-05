@@ -23,4 +23,3 @@
 
 ## Meta 
 * [Process](https://github.com/spacejump3/blok-tech-team-B/wiki/process)
-* [Resources](https://github.com/spacejump3/blok-tech-team-B/wiki/resources)
