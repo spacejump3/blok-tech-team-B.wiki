@@ -25,7 +25,7 @@ Knop in `favorites.ejs` voor verwijderen uit favorieten:
 </form>
 ```
 
-Vervolgens moet er aan de database worden verteld dat het specifieke dier moet worden 'geliked'. In de volgende functie wordt het `_id` en de `name` van het specifieke dier opgehaald uit de knop. Het `_id` wordt gebruikt als filter waarbij deze wordt gebruikt om de `liked` van het dier te verander naar `true`. Vervolgens wordt de gebruiker gestuurd naar een pagina waarin de naam van het dier wordt weergegeven en dat deze is toegevoegd aan favorieten.
+Vervolgens moet er aan de database worden verteld dat het specifieke dier moet worden 'geliked'. In de volgende functie wordt het `_id` en de `name` van het specifieke dier opgehaald uit de knop. Het `_id` wordt gebruikt als filter waarbij deze wordt gebruikt om de `liked` van het dier te verander naar `true`. 
 
 ```javascript
 exports.like = async (req, res) => {
@@ -42,6 +42,7 @@ exports.like = async (req, res) => {
     res.render('liked', { favoritePetLiked: `Succesfully added ${favoritePetName} to favorites!` })
 };
 ```
+Vervolgens wordt de gebruiker gestuurd naar een pagina waarin de naam van het dier wordt weergegeven en dat deze is toegevoegd aan favorieten.
 <br></br>
 ![Schermafbeelding 2023-04-05 215726](https://user-images.githubusercontent.com/94388546/230193990-efb449b9-5d97-452f-b8d1-c2845053f5f7.jpg)
 <br></br>
@@ -62,6 +63,7 @@ exports.removeLike = async (req, res) => {
    res.render('liked', { favoritePetLiked: `Succesfully removed ${favoritePetName} from favorites!` })
 }
 ```
+De gebruiker krijgt bij het verwijderen het volgende te zien:
 <br></br>
 ![Schermafbeelding 2023-04-05 215746](https://user-images.githubusercontent.com/94388546/230194155-c5897cd7-3e86-4787-b4b5-d10bc055c1c6.jpg)
 <br></br>
