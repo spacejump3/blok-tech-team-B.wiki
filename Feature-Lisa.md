@@ -62,12 +62,11 @@ Vervolgens word hij doorgestuurd naar de inlogpagina waarbij het volgende gebeur
 
 ```
 exports.inloggen = async (req, res) => {
-	try {
+try {
 		const email_filled = req.body.email.toLowerCase()
 		const password_filled = req.body.wachtwoord
 
-		// ingevulde wachtwoord moet overeenkomen met de hash
-		// Controleert of beide voorwaardes voldoen om verder in te loggen
+		// gebruiker word opgezocht in de database op basis van opgegeven email
 		const userValidation = await req.app.get('database').collection('users').findOne({
 			email: email_filled
 		})
