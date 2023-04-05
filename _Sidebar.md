@@ -11,7 +11,7 @@
 * [Database structure](https://github.com/spacejump3/blok-tech-team-B/wiki/database)
 
 ## Features
-* [Feature Joppe]()
+* [Feature Joppe](https://github.com/spacejump3/blok-tech-team-B/wiki/Feature-Joppe)
 * [Feature Luca](https://github.com/spacejump3/blok-tech-team-B/wiki/Feature-Luca)
 * [Feature Thimo]()
 * [Feature Stephan]()
