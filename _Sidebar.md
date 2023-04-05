@@ -17,8 +17,9 @@
 * [Feature Stephan]()
 * [Feature Lisa](https://github.com/spacejump3/blok-tech-team-B/wiki/Feature-Lisa)
 
-## Client-side
-* [Client-side Component](https://github.com/spacejump3/blok-tech-team-B/wiki/component)
+## Topics
+* [MVC-Model](https://github.com/spacejump3/blok-tech-team-B/wiki/MVC-Model)
+* [Sass](https://github.com/spacejump3/blok-tech-team-B/wiki/Sass)
 
 ## Meta 
 * [Process](https://github.com/spacejump3/blok-tech-team-B/wiki/process)
