@@ -41,12 +41,14 @@ In week twee heb ik een poging gedaan om te beginnen aan mijn feature. Ik merkte
 In de laatste week kon Joppe mij op weg helpen met de comment feature. Uiteindelijk is het helemaal gelukt. Daarna ben ik verder gegaan met de styling van mijn pagina en kon ik ook op basis van Joppe's feature meerdere afbeeldingen van één dier tonen op de focus pagina. Al in al ben ik erg tevreden met resultaat, maar het is zeker waard om dit soort projecten nog zelf te doen om verder te oefenen. Sommige dingen qua backend en JavaScript zijn namelijk nog steeds heel verwarrend voor mij.
 
 ## Proces Lisa 
+Het was vanaf het begin wel even wennen in een groepje met wat nieuwe klasgenoten, gelukkig had ik al snel het idee dat iedereen super gemotiveerd was om zijn en haar werk te doen. We konden heel goed overleggen, iedereen stond voor elkaar klaar en waren vaak op één lijn. Het gebruik maken van github was wel even wennen, tijdens mijn individuele opdracht heb ik eigenlijk alleen github gebruik via de website. Uiteindelijk had ik daar mijn draai in gevonden en werd ik er steeds beter in.
 
 ### Week 1 
-
+In de eerste week heb ik mij zowel bezig gehouden met huisstijl als het ontdekken van mijn nieuwe toegewezen feature. Ik wou graag van te voren een huisstijl in stellen, zodat we samen aan een geheel konden bouwen en we dit niet allemaal op het einde hoefden te doen. In de huisstijl heb ik laten zien hoe alle elementen er uit moesten zien. Zo ben ik meteen in ons bestand de header als partial gaan veranderen. Vervolgens ben ik informatie gaan verzamelen hoe ik een inlog pagina moest gaan maken. Aan het eind van de week had ik een werkende inlog pagina, waarbij gebruikers konden inloggen.
 ### Week 2 
-
+In de tweede week heb ik mij voornamelijk bezig gehouden met de topic en de sessie die nodig waren bij het inloggen. Nadat ik uiteindelijk mijn inlog werkend had gekregen, kon ik beginnen met het implenteren van een sessie. Hierin liep ik gedurende week een beetje in vast, gelukkig had Joppe kunnen vinden hoe je een sessie werkend kon krijgen. Ik had ook mezelf wat kunnen inlezen wat betreft de topic bycript, dit was gelukkig vrij makkelijk gedaan. Als laatst ben ik nog te werken gegaan aan het profiel, zodat die door een gebruiker kon worden geupdated. 
 ### Week 3 
+In de laatste week was het vooral de puntjes op de i te krijgen, ik had nog een logout gemaakt voor het profiel van de gebruikers zodat de sessie kon stoppen. En de laatste routes gemaakt om foutmeldingen te kunnen weergeven aan de gebruikers. Al met al ben ik zeer tevreden met wat we hebben kunnen neerzetten.
 
 ## Proces Thimo
 
