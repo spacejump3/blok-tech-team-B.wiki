@@ -68,7 +68,7 @@ De gebruiker krijgt bij het verwijderen het volgende te zien:
 ![Schermafbeelding 2023-04-05 215746](https://user-images.githubusercontent.com/94388546/230194155-c5897cd7-3e86-4787-b4b5-d10bc055c1c6.jpg)
 <br></br>
 
-Om de dieren weer te geven die zijn toegevoegd aan favorieten wordt bij het bezoeken van de 'saved pets' de volgende functie gebruikt waarbij er wordt gekeken of de `liked` van het dier naar `true` is veranderd. Vervolgens worden deze dieren meegestuurd als data bij het renderen van de 'saved pets` pagina.
+Om de dieren weer te geven die zijn toegevoegd aan favorieten wordt bij het bezoeken van de `saved pets` pagina de volgende functie gebruikt waarbij er wordt gekeken of de `liked` van het dier naar `true` is veranderd. Vervolgens worden deze dieren meegestuurd als data bij het renderen van de 'saved pets` pagina.
 ```javascript
 exports.favorites = async (req, res) => {
    const query = { liked: true }
@@ -81,7 +81,7 @@ exports.favorites = async (req, res) => {
 }
 ```
 
-Om deze data in op de pagina te laden wordt de volgende code gebruikt. Eerst wordt er gekeken of er wel favorieten zijn toegevoegd of niet afhankelijk van het aantal `favorites` dat is gevonden. Daarna wordt er met een `forEach` gezorgd dat elke dier apart wordt weergegeven.
+Om deze data in op de pagina te laden wordt de volgende code gebruikt. Eerst wordt er gekeken of er wel favorieten zijn toegevoegd of niet, afhankelijk van het aantal `favorites` dat is gevonden. Daarna wordt er met een `forEach` gezorgd dat elke dier apart wordt weergegeven.
 
 ```ejs
 <% if (favorites < 1) { %>
@@ -107,4 +107,7 @@ Om deze data in op de pagina te laden wordt de volgende code gebruikt. Eerst wor
         <a href="http://localhost:4000/"><button>Add favorites</button></a>
     </div>
 ```
+Als er nog geen dieren aan favorieten zijn toegevoegd, krijgt de gebruiker het volgende te zien bij het bezoeken van de `saved pets` pagina:
+![Schermafbeelding 2023-04-05 220514](https://user-images.githubusercontent.com/94388546/230196590-4f05bae2-2b75-420f-b329-66c9ad8a2b7f.jpg)
+
 
