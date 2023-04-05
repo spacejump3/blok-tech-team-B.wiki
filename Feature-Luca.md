@@ -22,4 +22,37 @@ Omdat de user wordt afgekapt, wordt er niet dubbele data opgeslagen in de user c
 _Error pagina_
 
 ## Hoe werkt het? 📝
+Wanneer mensen zich willen registreren is het van belang dat zij een username, email en wachtwoord invoeren. Omdat de username en email in kleine letters moeten worden opgeslagen heb ik deze code gebruikt.
+```javascript
+exports.accountAanmaken = async (req, res) => {
+    try {
+        const username_filled = req.body.username.toLowerCase()
+        const email_filled = req.body.email.toLowerCase()
+        const password_filled = req.body.wachtwoord
+```
+Zoals hierboven is uitgelegd is het belangrijk dat gebruikers niet dubbel kunnen registreren en in de database kunnen komen. Hiervoor heb ik deze code gebruikt. Ten eerste wordt er gekeken of de gebruiker al in de database bestaat. Wanneer deze al bestaat wordt de gebruiker naar de error pagina doorgeleid.
+```javascript
+const userExist = await req.app.get('database').collection('users').findOne({
+            $and: [
+                { username: username_filled },
+                { email: email_filled }
+            ]
+        })
+        if (userExist) {
+            res.render('error.ejs');
+        }
+```
+Wanneer de gebruiker niet bestaat in de database wordt er een nieuwe toegevoegd met deze code
+```javascript
+ else {
+            const hashedPassword = await bcrypt.hash(password_filled, 5)
+            const newUser = {
+                username: username_filled,
+                email: email_filled,
+                password: hashedPassword
+            }
 
+            await req.app.get('database').collection('users').insertOne(newUser)
+            res.redirect('/profile')
+        }
+```
