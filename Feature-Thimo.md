@@ -1,8 +1,8 @@
 ## Toevoegen van dieren aan favorieten
 
 Binnen de applicatie heb ik het toevoegen van dieren aan favorieten en het verwijderen uit favorieten toegevoegd. Met deze feature kan de gebruiker dieren opslaan als een mogelijke keuze voor het adopteren. De dieren worden weergegeven in de `saved pets` pagina om later nog terug te kunnen zien.
-![Schermafbeelding 2023-04-05 212028](https://user-images.githubusercontent.com/94388546/230184276-00274692-5349-47be-aea7-98cffea2bcf0.jpg)
 <br></br>
+![Schermafbeelding 2023-04-05 212028](https://user-images.githubusercontent.com/94388546/230184276-00274692-5349-47be-aea7-98cffea2bcf0.jpg)
 
 ## Werking van de feature
 
