@@ -85,27 +85,27 @@ Om deze data in op de pagina te laden wordt de volgende code gebruikt. Eerst wor
 
 ```ejs
 <% if (favorites < 1) { %>
-        <h2 class="zerostateFavoritesText">No pets have been saved yet! Click the button below to add favorites</h2>
-    <% } else { %>
-        <h2 class="zerostateFavoritesText">Here are your saved pets!</h2>
-    <% } %>
-    <div class="results">
-        <% favorites.forEach((favorite) => { %>
-            <div class="info"><img class="petpicture" src=" <%= favorite.images[0] %>" alt="photo of a pet" />
-               <div><h2><%= favorite.name %></h2>
-                    <h2><%= favorite.age %></h2>
-                    <h2><%= favorite.soort %></h2>
-                    <h2><%= favorite.trait %></h2>
-                    <form class="favoriteForm" method="post" action="/removelike">
-                        <input type="hidden" name="favoritename" value="<%= favorite.name %>">
-                        <button class="unlikeBtn" name="favorite" type="submit" value="<%= favorite._id %>">Remove</button>
-                        <a href="/result/<%= favorite._id %>">More info</a>
-                    </form>
-                </div>
+    <h2 class="zerostateFavoritesText">No pets have been saved yet! Click the button below to add favorites</h2>
+<% } else { %>
+    <h2 class="zerostateFavoritesText">Here are your saved pets!</h2>
+<% } %>
+<div class="results">
+    <% favorites.forEach((favorite) => { %>
+        <div class="info"><img class="petpicture" src=" <%= favorite.images[0] %>" alt="photo of a pet" />
+            <div><h2><%= favorite.name %></h2>
+                 <h2><%= favorite.age %></h2>
+                 <h2><%= favorite.soort %></h2>
+                 <h2><%= favorite.trait %></h2>
+                <form class="favoriteForm" method="post" action="/removelike">
+                    <input type="hidden" name="favoritename" value="<%= favorite.name %>">
+                    <button class="unlikeBtn" name="favorite" type="submit" value="<%= favorite._id %>">Remove</button>
+                    <a href="/result/<%= favorite._id %>">More info</a>
+                </form>
             </div>
-        <% }) %>
-        <a href="http://localhost:4000/"><button>Add favorites</button></a>
-    </div>
+        </div>
+    <% }) %>
+    <a href="http://localhost:4000/"><button>Add favorites</button></a>
+</div>
 ```
 Als er nog geen dieren aan favorieten zijn toegevoegd, krijgt de gebruiker het volgende te zien bij het bezoeken van de `saved pets` pagina:
 ![Schermafbeelding 2023-04-05 220514](https://user-images.githubusercontent.com/94388546/230196590-4f05bae2-2b75-420f-b329-66c9ad8a2b7f.jpg)
