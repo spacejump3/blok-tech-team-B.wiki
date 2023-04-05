@@ -7,6 +7,8 @@ Binnen de applicatie heb ik het toevoegen van dieren aan favorieten en het verwi
 
 ## Werking van de feature
 
+### Knoppen 
+
 Om een dier te kunnen toevoegen aan favorieten zal er een knop moeten worden toegevoegd bij elk resultaat op de resultaten pagina. Met een post-request wordt er vervolgens voor gezorgd dat het dier wordt geüpdatet als 'liked'. Dit geldt ook voor het verwijderen uit favorieten.
 
 Knop in `result.ejs` voor toevoegen aan favorieten:
@@ -24,6 +26,8 @@ Knop in `favorites.ejs` voor verwijderen uit favorieten:
     <button class="unlikeBtn" name="favorite" type="submit" value="<%= favorite._id %>">Remove</button>
 </form>
 ```
+
+### Updaten van dieren in database
 
 Vervolgens moet er aan de database worden verteld dat het specifieke dier moet worden 'geliked'. In de volgende functie wordt het `_id` en de `name` van het specifieke dier opgehaald uit de knop. Het `_id` wordt gebruikt als filter waarbij deze wordt gebruikt om de `liked` van het dier te verander naar `true`. 
 
@@ -67,6 +71,8 @@ De gebruiker krijgt bij het verwijderen het volgende te zien:
 <br></br>
 ![Schermafbeelding 2023-04-05 215746](https://user-images.githubusercontent.com/94388546/230194155-c5897cd7-3e86-4787-b4b5-d10bc055c1c6.jpg)
 <br></br>
+
+### Laden van favorieten
 
 Om de dieren weer te geven die zijn toegevoegd aan favorieten wordt bij het bezoeken van de `saved pets` pagina de volgende functie gebruikt waarbij er wordt gekeken of de `liked` van het dier naar `true` is veranderd. Vervolgens worden deze dieren meegestuurd als data bij het renderen van de `saved pets` pagina.
 ```javascript
