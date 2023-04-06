@@ -11,7 +11,7 @@
 * [Database structure](https://github.com/spacejump3/blok-tech-team-B/wiki/database)
 
 ## Perfomance & Building
-* [gzip]()
+* [gzip](https://github.com/spacejump3/blok-tech-team-B/wiki/Gzip)
 
 ## Features
 * [Feature Joppe](https://github.com/spacejump3/blok-tech-team-B/wiki/Feature-Joppe)
