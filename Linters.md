@@ -116,3 +116,8 @@ Hier is ook onder `"extends"` en `"plugins"` te zien dat Prettier wordt gebruikt
 }
 ```
 Dit staat gelijk aan de linter regels die eerder beschreven staan.
+
+### Bronnen
+- https://dev.to/andrewbaisden/how-to-use-eslint-and-prettier-for-code-analysis-and-formatting-1b4g
+- https://prettier.io/docs/en/options.html
+- https://prettier.io/docs/en/configuration.html
