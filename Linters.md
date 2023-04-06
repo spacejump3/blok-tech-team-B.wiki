@@ -4,11 +4,11 @@ Voor dit onderdeel is het ook belangrijk dat iedereen op één lijn werkt. Dit z
 ## Algemeen 🔍
 - Comments in het Nederlands
 - Classes, variables in het Engels
-- We gebruiken prettier als formatter/linter
+- We gebruiken ESLint met prettier als plugin als formatter/linter
 
 ### HTML 👨🏽‍💻
 - We gebruiken EJS als templating engine
-- We gebruiken double qoutes
+- We gebruiken double quotes
 
 ### JavaScript ⚙️
 - We gebruiken single quotes
@@ -63,3 +63,56 @@ li {
 	background-color: #0003;
 }
 ```
+### Gebruik van linter
+
+Voor een linter gebruiken we ESLint met de Prettier plugin zodat er automatisch wordt gekeken of onze regels ook worden toegepast in de code. Hierbij worden de regels ook automatisch toegepast bij het veranderen/opslaan van de code voor het gemak.
+
+De regels hebben we in een `.eslintrc.json` en een `.prettierrc.json` bestand gezet in de root die worden gebruikt voor het enforcen van de regels:
+- `.eslintrc.json`:
+```json
+{
+    "env": {
+        "browser": true,
+        "commonjs": true,
+        "es2021": true,
+        "node": true
+    },
+    "extends": ["eslint:recommended", "plugin:prettier/recommended"],
+    "plugins": ["prettier"],
+    "parserOptions": {
+        "ecmaVersion": "latest"
+    },
+    "rules": {
+        "indent": ["error", "tabs"],
+        "linebreak-style": ["error", "windows"],
+        "quotes": ["error", "single"],
+        "semi": ["error", "never"],
+        "no-console": "off",
+        "no-unused-vars": "off"
+    }
+}
+```
+Hier is ook onder `"extends"` en `"plugins"` te zien dat Prettier wordt gebruikt.
+<br></br>
+<br></br>
+- `.prettierrc.json`:
+```json
+{
+	"printWidth": 80,
+
+	"semi": false,
+
+	"singleQuote": true,
+
+	"tabWidth": 4,
+
+	"useTabs": false,
+
+	"trailingComma": "none",
+
+	"endOfLine": "auto",
+
+	"bracketSpacing": true
+}
+```
+Dit staat gelijk aan de linter regels die eerder beschreven staan.
