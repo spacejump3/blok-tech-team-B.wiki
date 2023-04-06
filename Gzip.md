@@ -1,4 +1,4 @@
-# Gzip
+# Performance & Building 🏠
 
 ## Wat is gzip? 📜
 Gzip is een compressie-algoritme dat wordt gebruikt om de grootte van webpagina's en andere bestanden te verminderen. Wanneer een browser een webpagina laadt, kan de server waarop de pagina wordt gehost, de pagina comprimeren met gzip voordat deze wordt verzonden. Dit betekent dat de pagina sneller kan worden gedownload en dat er minder gegevens hoeven te worden overgedragen, waardoor de laadtijd van de pagina wordt verminderd.
