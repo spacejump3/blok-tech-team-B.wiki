@@ -33,7 +33,7 @@ In ons ejs bestand hebben we een script tag geplaatst en bij de image een loadin
 <script src="/static/intersectionObv.js"></script>
 ```
 
-## Hoe ziet het eruit
+## Hoe ziet het eruit? 🫣
 Nadat de user de form heeft ingevuld over welk dier bij diegene past, komen er veel resultaten uit. Met lazyloading zorgen we ervoor dat niet gelijk alle images worden ingeladen maar er op gewacht wordt tot dat deze in beeld komen. Hieronder is een foto te zien waarbij de eerste paar foto's op beeld staan:
 ![eerste images](https://user-images.githubusercontent.com/96444157/230386279-9d32eb32-7e28-4be0-bfca-acd9e7643645.jpg)
 
