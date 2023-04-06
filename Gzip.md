@@ -19,7 +19,7 @@ Uiteindelijk voeg je de middleware functie toe
 app.use(compression())
 ```
 
-## Server reactie 💨
+## Hoe ziet het eruit? 💨
 Nadat we gzip in onze applicatie hebben geïmplementeerd, bekeken we of we een verschil zagen bij onze server reactie. We hebben gekeken naar de laadtijd van alle bestanden. Hieronder ziet u de vergelijking.
 ![voor gzip](https://user-images.githubusercontent.com/96444157/230353471-d92d2a6a-bbc5-452d-aeef-5bc1d0f7dc98.jpg)
 :--:
