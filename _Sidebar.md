@@ -13,6 +13,7 @@
 ## Perfomance & Building
 * [Gzip](https://github.com/spacejump3/blok-tech-team-B/wiki/Gzip)
 * [Lazy loading](https://github.com/spacejump3/blok-tech-team-B/wiki/Lazyloading)
+* [Resizing Images](https://github.com/spacejump3/blok-tech-team-B/wiki/Resizing)
 
 ## Features
 * [Feature Joppe](https://github.com/spacejump3/blok-tech-team-B/wiki/Feature-Joppe)
