@@ -10,6 +10,9 @@
 ## Server-side
 * [Database structure](https://github.com/spacejump3/blok-tech-team-B/wiki/database)
 
+## Perfomance & Building
+* [gzip]()
+
 ## Features
 * [Feature Joppe](https://github.com/spacejump3/blok-tech-team-B/wiki/Feature-Joppe)
 * [Feature Luca](https://github.com/spacejump3/blok-tech-team-B/wiki/Feature-Luca)
